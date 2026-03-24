@@ -1,0 +1,68 @@
+.cta-section {
+  background: #0d1f2c;
+
+  @include media(desktop) {
+  }
+}
+
+.cta-bg-wrapper {
+  padding-top: 48px;
+  padding-bottom: 56px;
+
+  @include media(desktop) {
+  }
+}
+
+.cta-container {
+}
+
+.cta-title-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.cta-title {
+  color: #e1edf6;
+
+  @include media(desktop) {
+  }
+}
+
+.cta-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.cta-text {
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5;
+  text-align: center;
+  color: #e1edf6;
+
+  @include media(desktop) {
+    max-width: 347px;
+  }
+}
+
+.cta-img {
+  @include media(desktop) {
+    min-width: 196px;
+  }
+}
+
+.cta-btn {
+  @include media(desktop) {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

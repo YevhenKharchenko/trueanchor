@@ -98,6 +98,7 @@
 
   @include media(desktop) {
     font-size: 16px;
+    min-width: 379px;
     order: 1;
   }
 }

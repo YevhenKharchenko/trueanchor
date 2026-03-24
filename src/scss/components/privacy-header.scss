@@ -1,5 +1,5 @@
 .privacy-header {
-  background: #d9e9eb;
+  background: #e1edf6;
   padding-top: 12px;
   padding-bottom: 12px;
   position: fixed;
@@ -15,11 +15,12 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  font-family: 'Oxanium', sans-serif;
+  font-family: 'Caudex', sans-serif;
   font-weight: 400;
   font-size: 12px;
+  line-height: 1.5;
   text-align: center;
-  color: #1c1c1b;
+  color: #0d1f2c;
   max-width: max-content;
 
   @include media(desktop) {
@@ -27,4 +28,6 @@
 }
 
 .arrow-back-icon {
+  stroke: #0d1f2c;
+  fill: none;
 }

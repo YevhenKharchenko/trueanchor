@@ -1,0 +1,135 @@
+.relaxation-section {
+  @include media(desktop) {
+  }
+}
+
+.relaxation-bg-wrapper {
+  padding-top: 40px;
+  padding-bottom: 60px;
+
+  @include media(desktop) {
+    padding-top: 48px;
+    padding-bottom: 56px;
+  }
+}
+
+.relaxation-title-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.relaxation-title {
+  @include media(desktop) {
+  }
+}
+
+.relaxation-container {
+  padding: 0;
+
+  @include media(desktop) {
+    padding: 0 120px;
+  }
+}
+
+.relaxation-text-wrapper {
+  padding: 0 16px;
+  margin-bottom: 40px;
+
+  @include media(desktop) {
+    padding: 0;
+  }
+}
+
+.relaxation-text {
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: #0d1f2c;
+
+  @include media(desktop) {
+    font-size: 16px;
+  }
+}
+
+.relaxation-content-wrapper {
+  background: #94c0e3;
+  padding-bottom: 24px;
+
+  @include media(desktop) {
+    border-radius: 8px;
+    padding: 86px 48px;
+    max-width: 947px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url(../img/relaxation/relaxation-bg-desk.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+  }
+}
+
+.relaxation-img {
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    display: none;
+  }
+}
+
+.relaxation-list {
+  padding: 0 16px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+
+  @include media(desktop) {
+    padding: 0;
+    justify-content: space-between;
+  }
+}
+
+.relaxation-top-list {
+  margin-bottom: 8px;
+
+  @include media(desktop) {
+    margin-bottom: 24px;
+  }
+}
+
+.relaxation-list-item {
+  background: #e1edf6;
+  border: 2px solid rgba(37, 83, 119, 0.5);
+  border-radius: 8px;
+  padding: 22px;
+  width: 100%;
+  max-width: 164px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include media(desktop) {
+    padding: 59px 22px;
+    max-width: 170px;
+  }
+}
+
+.relaxation-item-text {
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #0d1f2c;
+
+  @include media(desktop) {
+    font-size: 16px;
+  }
+}
+
+.relaxation-bottom-list {
+  @include media(desktop) {
+  }
+}

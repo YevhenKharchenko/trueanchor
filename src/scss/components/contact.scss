@@ -1,14 +1,14 @@
 .contact-section {
-  background: #9cc7d0;
+  background: #94c0e3;
 }
 
 .contact-bg-wrapper {
-  padding-top: 40px;
+  padding-top: 56px;
   padding-bottom: 56px;
 
   @include media(desktop) {
     padding-top: 48px;
-    padding-bottom: 64px;
+    padding-bottom: 56px;
   }
 }
 
@@ -31,30 +31,53 @@
 }
 
 .contact-text {
-  font-family: 'Oxanium', sans-serif;
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: #0d1f2c;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+}
+
+.contact-link-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+  }
+}
+
+.contact-link-text {
+  font-family: 'Caudex', sans-serif;
   font-weight: 400;
   font-size: 14px;
   line-height: 1.5;
   text-align: center;
-  color: #1c1c1b;
-  margin-bottom: 20px;
+  color: #0d1f2c;
 
   @include media(desktop) {
     font-size: 16px;
-    max-width: 740px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 24px;
   }
 }
 
 .contact-email-link {
-  font-family: 'Oxanium', sans-serif;
+  font-family: 'Caudex', sans-serif;
   font-weight: 400;
   font-size: 14px;
   line-height: 1.5;
   text-align: center;
-  color: #6e5d4c;
+  color: #0d1f2c;
   display: flex;
   align-items: center;
   justify-content: center;

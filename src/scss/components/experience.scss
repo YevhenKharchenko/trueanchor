@@ -1,0 +1,81 @@
+.experience-section {
+  @include media(desktop) {
+  }
+}
+
+.experience-bg-wrapper {
+  padding-top: 48px;
+  padding-bottom: 56px;
+
+  @include media(desktop) {
+    padding-top: 48px;
+    padding-bottom: 64px;
+  }
+}
+
+.experience-container {
+}
+
+.experience-title-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.experience-title {
+  @include media(desktop) {
+  }
+}
+
+.experience-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.experience-text-wrapper {
+  @include media(desktop) {
+    max-width: 676px;
+  }
+}
+
+.experience-top-text {
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: #0d1f2c;
+  margin-bottom: 20px;
+
+  @include media(desktop) {
+    font-size: 24px;
+    text-align: left;
+    margin-bottom: 24px;
+  }
+}
+
+.experience-bottom-text {
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: #0d1f2c;
+
+  @include media(desktop) {
+    font-size: 16px;
+    text-align: left;
+  }
+}
+
+.experience-img {
+  @include media(desktop) {
+    min-width: 365px;
+  }
+}

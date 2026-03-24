@@ -1,0 +1,94 @@
+.features-section {
+  background: #94c0e3;
+}
+
+.features-bg-wrapper {
+  padding-top: 48px;
+  padding-bottom: 56px;
+
+  @include media(desktop) {
+  }
+}
+
+.features-container {
+}
+
+.features-title-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.features-title {
+  @include media(desktop) {
+  }
+}
+
+.features-text {
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: #0d1f2c;
+  margin-bottom: 40px;
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.features-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+
+  @include media(desktop) {
+    gap: 24px;
+  }
+}
+
+.features-list-item {
+  background: #e1edf6;
+  border: 2px solid rgba(37, 83, 119, 0.5);
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 164px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    padding: 22px 30px;
+    max-width: 310px;
+  }
+}
+
+.features-icon {
+  min-width: 48px;
+
+  @include media(desktop) {
+  }
+}
+
+.features-item-text {
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: #0d1f2c;
+
+  @include media(desktop) {
+    font-size: 16px;
+    text-align: left;
+  }
+}
