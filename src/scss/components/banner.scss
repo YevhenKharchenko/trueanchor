@@ -1,8 +1,8 @@
 .cookie-banner-section {
-  background: #1c1c1b;
+  background: #0d1f2c;
   width: 100%;
   max-width: 375px;
-  padding: 56px 46px;
+  padding: 56px 40px;
   margin: 0 auto;
   position: fixed;
   bottom: 0;
@@ -30,13 +30,13 @@
 }
 
 .cookie-banner-text {
-  font-family: 'Oxanium', sans-serif;
-  font-weight: 300;
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
   font-size: 14px;
-  line-height: 1.3;
+  line-height: 1.5;
   text-align: center;
-  color: #d9e9eb;
-  margin-bottom: 32px;
+  color: #e1edf6;
+  margin-bottom: 24px;
 
   @include media(desktop) {
     max-width: max-content;
@@ -57,13 +57,14 @@
 }
 
 .cookie-decline-btn {
-  border-bottom: 1px solid #d9e9eb;
+  border-bottom: 1px solid #e1edf6;
   padding: 7px 9px;
-  font-family: 'Oxanium', sans-serif;
-  font-weight: 300;
+  font-family: 'Caudex', sans-serif;
+  font-weight: 400;
   font-size: 12px;
+  line-height: 1.5;
   text-align: center;
-  color: #d9e9eb;
+  color: #e1edf6;
   width: 100%;
   max-width: max-content;
 
@@ -73,14 +74,15 @@
 
 .cookie-accept-btn {
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
-  background: #d9e9eb;
+  background: #e1edf6;
   border-radius: 4px;
   padding: 8px 10px;
-  font-family: 'Oxanium', sans-serif;
+  font-family: 'Caudex', sans-serif;
   font-weight: 400;
   font-size: 12px;
+  line-height: 1.5;
   text-align: center;
-  color: #1c1c1b;
+  color: #0d1f2c;
   width: 100%;
   max-width: max-content;
 
